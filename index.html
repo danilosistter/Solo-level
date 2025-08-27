@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solo Leveling Painel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>⚔️ Painel Solo Leveling</h1>
+    <div id="stats">
+      <p><strong>XP:</strong> <span id="xp">0</span></p>
+      <p><strong>Habitantes:</strong> <span id="habitantes">0</span></p>
+    </div>
+
+    <button onclick="gerarMissao()">Gerar Missão Diária</button>
+    <div id="missoes"></div>
+
+    <h2>🎁 Inventário</h2>
+    <div id="inventario"></div>
+
+    <h2>⚙️ Configurações</h2>
+    <button onclick="baixarBackup()">Baixar Backup</button>
+    <input type="file" id="fileInput" onchange="restaurarBackup(event)" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
